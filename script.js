@@ -61,15 +61,28 @@ function updateMenuLabel() {
 }
 
 function updateMetadata(dictionary) {
-  document.title = dictionary.documentTitle;
+  const page = document.body.dataset.page || "home";
+  const pageMetadataKeys = {
+    home: ["documentTitle", "metaDescription", "ogTitle", "ogDescription"],
+    institute: ["instituteDocumentTitle", "instituteMetaDescription", "instituteOgTitle", "instituteOgDescription"],
+    action: ["actionDocumentTitle", "actionMetaDescription", "actionOgTitle", "actionOgDescription"],
+    transparency: ["transparencyDocumentTitle", "transparencyMetaDescription", "transparencyOgTitle", "transparencyOgDescription"],
+    contact: ["contactDocumentTitle", "contactMetaDescription", "contactOgTitle", "contactOgDescription"],
+  };
+  const [titleKey, descriptionKey, openGraphTitleKey, openGraphDescriptionKey] =
+    pageMetadataKeys[page] || pageMetadataKeys.home;
+
+  document.title = dictionary[titleKey] || dictionary.documentTitle;
 
   const description = document.querySelector('meta[name="description"]');
   const openGraphTitle = document.querySelector('meta[property="og:title"]');
   const openGraphDescription = document.querySelector('meta[property="og:description"]');
 
-  if (description) description.content = dictionary.metaDescription;
-  if (openGraphTitle) openGraphTitle.content = dictionary.ogTitle;
-  if (openGraphDescription) openGraphDescription.content = dictionary.ogDescription;
+  if (description) description.content = dictionary[descriptionKey] || dictionary.metaDescription;
+  if (openGraphTitle) openGraphTitle.content = dictionary[openGraphTitleKey] || dictionary.ogTitle;
+  if (openGraphDescription) {
+    openGraphDescription.content = dictionary[openGraphDescriptionKey] || dictionary.ogDescription;
+  }
 }
 
 function applyLanguage(language, persist = true) {

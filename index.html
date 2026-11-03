@@ -14,10 +14,29 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261029-3">
+    <link rel="stylesheet" href="styles.css?v=20261103-1">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NGO",
+        "name": "Selva Institute",
+        "legalName": "INSTITUTO DE FORMAÇÃO DE LIDERANÇAS ESTRATÉGICAS PARA A AMERICA LATINA",
+        "taxID": "69.587.971/0001-86",
+        "url": "https://selvainstitute.org",
+        "email": "geral@selvainstitute.org",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Dr Neto de Araujo, 320 - 13º andar - Conjunto 1304",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "postalCode": "04.111-001",
+          "addressCountry": "BR"
+        }
+      }
+    </script>
     <title>Selva Institute — Formamos líderes</title>
   </head>
-  <body>
+  <body data-page="home">
     <a class="skip-link" href="#conteudo" data-i18n="skipLink">Ir para o conteúdo</a>
 
     <header class="site-header" data-header>
@@ -26,10 +45,10 @@
       </a>
 
       <nav class="nav" id="menu-principal" aria-label="Navegação principal" data-nav data-i18n-aria-label="navAria">
-        <a href="#instituto" data-i18n="navInstitute">O Instituto</a>
-        <a href="#atuacao" data-i18n="navWork">Atuação</a>
-        <a href="#programas" data-i18n="navPrograms">Programas</a>
-        <a href="#contato" data-i18n="navContact">Contato</a>
+        <a href="instituto.html" data-i18n="navInstitute">O Instituto</a>
+        <a href="atuacao.html" data-i18n="navAction">Atuação e programas</a>
+        <a href="transparencia.html" data-i18n="navTransparency">Transparência</a>
+        <a href="contato.html" data-i18n="navContact">Contato</a>
       </nav>
 
       <div
@@ -255,17 +274,34 @@
       <div class="shell footer-main">
         <img src="assets/selva-institute-logo.svg" alt="Selva Institute">
         <p data-i18n="footerTagline">Formação de lideranças e organizações da sociedade civil.</p>
-        <div>
+        <div class="footer-region">
           <p data-i18n="regionPlain">Brasil · América Latina</p>
         </div>
+        <dl class="footer-legal">
+          <div>
+            <dt data-i18n="legalNameLabel">Razão social oficial</dt>
+            <dd data-i18n="legalName">INSTITUTO DE FORMAÇÃO DE LIDERANÇAS ESTRATÉGICAS PARA A AMERICA LATINA</dd>
+          </div>
+          <div>
+            <dt data-i18n="charityIdLabel">CNPJ / Charity ID</dt>
+            <dd data-i18n="charityId">69.587.971/0001-86</dd>
+          </div>
+          <div>
+            <dt data-i18n="physicalAddressLabel">Endereço físico</dt>
+            <dd><span data-i18n="addressLine1">Rua Dr Neto de Araujo, 320 — 13º andar — Conjunto 1304</span><br><span data-i18n="addressLine2">Vila Mariana — São Paulo — SP</span><br><span data-i18n="addressLine3">CEP 04.111-001 — Brasil</span></dd>
+          </div>
+        </dl>
       </div>
       <div class="shell footer-base">
         <p>© <span data-year></span> Selva Institute</p>
-        <a href="#inicio" data-i18n="backToTop">Voltar ao topo ↑</a>
+        <div class="footer-base-links">
+          <a href="transparencia.html" data-i18n="footerTransparency">Transparência institucional</a>
+          <a href="#inicio" data-i18n="backToTop">Voltar ao topo ↑</a>
+        </div>
       </div>
     </footer>
 
-    <script src="translations.js?v=20261029-2"></script>
-    <script src="script.js?v=20261029-2"></script>
+    <script src="translations.js?v=20261103-1"></script>
+    <script src="script.js?v=20261103-1"></script>
   </body>
 </html>
