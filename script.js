@@ -68,6 +68,7 @@ function updateMetadata(dictionary) {
     action: ["actionDocumentTitle", "actionMetaDescription", "actionOgTitle", "actionOgDescription"],
     transparency: ["transparencyDocumentTitle", "transparencyMetaDescription", "transparencyOgTitle", "transparencyOgDescription"],
     contact: ["contactDocumentTitle", "contactMetaDescription", "contactOgTitle", "contactOgDescription"],
+    guide: ["guideDocumentTitle", "guideMetaDescription", "guideOgTitle", "guideOgDescription"],
   };
   // Pages without translated metadata (e.g. guia-captacao, PT only) keep their own title and description.
   if (!pageMetadataKeys[page]) return;
