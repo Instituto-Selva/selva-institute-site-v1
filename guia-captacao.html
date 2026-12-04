@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guia de captação de recursos para organizações da causa animal — SELVA</title>
+  <meta name="description" content="Guia prático e gratuito com 8 pilares de captação de recursos para ativistas e organizações da causa animal no Brasil. Baixe o PDF.">
+  <link rel="canonical" href="https://selvainstitute.org/guia-captacao">
+
+  <!-- Compartilhamento (WhatsApp, LinkedIn, redes) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Guia de captação de recursos para organizações da causa animal">
+  <meta property="og:description" content="8 pilares para diversificar e fortalecer o financiamento da sua organização. PDF gratuito.">
+  <meta property="og:url" content="https://selvainstitute.org/guia-captacao">
+  <meta property="og:image" content="https://selvainstitute.org/assets/guia-captacao/og-guia-captacao.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#F5F1E8">
+  <link rel="icon" href="assets/selva-institute-logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261204-1">
+
+  <style>
+    /* Estilos só desta página: tudo fica dentro de .guia para não interferir no site */
+    .guia{
+      --creme:#F5F1E8;
+      --linha:#DCD6C8;
+      --tinta:#1E2A27;
+      --tinta-suave:#4B5753;
+      --verde:#143D32;
+      --salvia:#87B78B;
+      --dourado:#C2923D;
+      --dourado-esc:#A57A2E;
+      --raio:14px;
+      --fonte-titulo:"Playfair Display",Georgia,serif;
+      --fonte-ui:Montserrat,ui-sans-serif,system-ui,sans-serif;
+      font-family:var(--fonte-ui);
+      color:var(--tinta);
+      line-height:1.55;
+      background:var(--creme);
+      -webkit-font-smoothing:antialiased;
+      padding-top:84px;
+      padding-bottom:4rem;
+    }
+    @media (max-width:1100px){.guia{padding-top:74px}}
+    @media (max-width:560px){.guia{padding-top:68px}}
+    .guia *,.guia *::before,.guia *::after{box-sizing:border-box}
+    .guia img{max-width:100%;height:auto;display:block}
+    .guia a{color:inherit}
+    .guia .campo small{font-weight:400;color:var(--tinta-suave)}
+
+    .guia-conteudo{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+    .guia .rotulo{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dourado);font-weight:600}
+    .guia h1,.guia h2,.guia h3{font-family:var(--fonte-titulo);font-weight:600;line-height:1.15;letter-spacing:0;margin:0}
+
+    .guia .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;padding:3rem 0 4.5rem}
+    .guia .hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:.9rem 0 1.2rem}
+    .guia .hero h1 em{font-style:normal;color:var(--dourado)}
+    .guia .hero .lead{font-size:1.15rem;color:var(--tinta-suave);max-width:36rem;margin:0 0 2rem}
+    .guia .acoes{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center}
+    .guia .acoes .botao{border:0;cursor:pointer;font-family:inherit}
+    .guia .botao{display:inline-flex;align-items:center;gap:.6rem;background:var(--dourado);color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;padding:1rem 1.6rem;border-radius:0;transition:background .15s, transform .15s}
+    .guia .botao:hover{background:var(--dourado-esc);transform:translateY(-1px)}
+    .guia .botao:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+    .guia .botao svg{width:20px;height:20px}
+    .guia .meta{font-size:.88rem;color:var(--tinta-suave);margin-top:1rem}
+    .guia .janela{border:0;padding:0;background:transparent;width:min(560px,calc(100% - 2rem));max-height:calc(100dvh - 2rem);overflow:visible;color:var(--tinta)}
+    .guia .janela::backdrop{background:rgba(23,39,33,.62)}
+    .guia .janela[open]{animation:surgir .18s ease-out}
+    @keyframes surgir{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .guia .janela-corpo{position:relative;background:#fff;border-top:4px solid var(--dourado);padding:2rem 2rem 1.75rem;max-height:calc(100dvh - 2rem);overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.25)}
+    .guia .fechar{position:absolute;top:.75rem;right:.75rem;width:40px;height:40px;display:grid;place-items:center;background:transparent;border:0;cursor:pointer;color:var(--tinta-suave)}
+    .guia .fechar:hover{color:var(--tinta)}
+    .guia .fechar svg{width:22px;height:22px}
+    .guia .janela .form-titulo{margin:0 0 .5rem}
+    .guia .form-sub{margin:0 0 1.4rem;color:var(--tinta-suave);font-size:.95rem}
+    .guia .botao-fechar-ok{margin-top:1rem;border:0;cursor:pointer;font-family:inherit}
+    body.sem-rolagem{overflow:hidden}
+    @media (max-width:560px){
+      .guia .janela{width:100%;max-width:100%;height:100dvh;max-height:100dvh;margin:0}
+      .guia .janela-corpo{min-height:100dvh;max-height:100dvh;padding:3.25rem 1.25rem 2rem}
+    }
+    .guia .form-titulo{font-family:var(--fonte-titulo);font-size:1.75rem;font-weight:600;line-height:1.2;color:var(--tinta);margin:0 0 .9rem;padding-right:2rem}
+    .guia .campos{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .guia .campo{display:flex;flex-direction:column;gap:.35rem;font-size:.85rem;font-weight:600;color:var(--tinta)}
+    .guia .campo-largo{grid-column:1 / -1}
+    .guia .campo abbr,.guia .marcar abbr{color:var(--dourado-esc);text-decoration:none}
+    .guia .campo input{font:inherit;font-weight:400;font-size:1rem;color:var(--tinta);background:var(--creme);border:1px solid #CFC7B6;border-radius:0;padding:.75rem .85rem}
+    .guia .campo input:focus{outline:2px solid var(--dourado);outline-offset:0;border-color:var(--dourado);background:#fff}
+    .guia .campo input[aria-invalid="true"]{border-color:#B3261E}
+    .guia .marcar{display:flex;gap:.65rem;align-items:flex-start;font-size:.83rem;line-height:1.45;color:var(--tinta-suave);margin-top:1rem}
+    .guia .marcar input{width:18px;height:18px;margin:.1rem 0 0;flex:none;accent-color:var(--dourado-esc)}
+    .guia .marcar a{color:var(--tinta)}
+    .guia .isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+    .guia .form-erro{color:#B3261E;font-size:.88rem;margin:1rem 0 0}
+    .guia .form-guia .botao{margin-top:1.25rem;border:0;cursor:pointer;font-family:inherit}
+    .guia .form-guia .botao[disabled]{opacity:.7;cursor:wait;transform:none}
+    .guia .form-ok{outline:none}
+    .guia .form-ok p{margin:0 0 .5rem;color:var(--tinta-suave)}
+    .guia .form-ok a{color:var(--tinta);font-weight:600}
+    @media (max-width:560px){.guia .campos{grid-template-columns:1fr}}
+    .guia .capa{position:relative;justify-self:center;max-width:360px;width:100%}
+    .guia .capa::before{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--salvia);border-radius:var(--raio);opacity:.45}
+    .guia .capa img{position:relative;border-radius:6px;box-shadow:0 18px 40px rgba(5,60,62,.25)}
+    @media (max-width:860px){.guia .hero{grid-template-columns:1fr;gap:2.5rem;padding-top:1.5rem}.guia .capa{max-width:200px;order:-1;justify-self:center}.guia .acoes{justify-content:center}.guia .hero .meta{text-align:center}}
+
+    .guia .secao{border-top:1px solid var(--linha);padding:4rem 0;text-align:center}
+    .guia .secao > div{max-width:960px;margin:0 auto}
+    .guia .secao h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:1.1rem}
+    .guia .secao p{max-width:44rem;color:var(--tinta-suave);margin:0 auto 1rem}
+    @media (max-width:760px){.guia .secao{padding:3rem 0}}
+
+    .guia .dicas{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+    .guia .dicas li{border-top:3px solid var(--dourado);padding:1rem .5rem 0;color:var(--tinta-suave)}
+    .guia .dicas b{color:var(--tinta);display:block;margin-bottom:.3rem}
+
+    .guia .autores{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2rem}
+    .guia .autores article{border-top:3px solid var(--dourado);padding-top:1rem}
+    .guia .autores h3{font-size:1.1rem;margin-bottom:.15rem}
+    .guia .autores .parte-de{font-size:.82rem;color:var(--dourado);font-weight:600;margin-bottom:.6rem;display:block}
+    .guia .autores p{font-size:.95rem}
+
+
+
+    .guia .aviso{font-size:.82rem;color:var(--tinta-suave);max-width:52rem;margin:2.5rem auto 0;text-align:center}
+  </style>
+</head>
+<body data-page="guide">
+
+  <a class="skip-link" href="#conteudo" data-i18n="skipLink">Ir para o conteúdo</a>
+  <header class="site-header" data-header>
+    <a class="mini-brand" href="index.html" aria-label="Selva Institute — início" data-i18n-aria-label="homeAria"><img src="assets/selva-institute-logo.svg" alt="Selva Institute"></a>
+    <nav class="nav" id="menu-principal" aria-label="Navegação principal" data-nav data-i18n-aria-label="navAria"><a href="instituto.html" data-i18n="navInstitute">O Instituto</a><a href="atuacao.html" data-i18n="navAction">Atuação e programas</a><a href="transparencia.html" data-i18n="navTransparency">Transparência</a><a href="contato.html" data-i18n="navContact">Contato</a><a href="guia-captacao" aria-current="page" data-i18n="navDownloads">Downloads</a></nav>
+    <div class="language-switcher" aria-label="Selecionar idioma" data-i18n-aria-label="languageSelectorAria" role="group"><button class="language-option" type="button" data-language="pt-BR" aria-pressed="true" aria-label="Mudar para português">PT</button><button class="language-option" type="button" data-language="en" aria-pressed="false" aria-label="Switch to English">EN</button><button class="language-option" type="button" data-language="es" aria-pressed="false" aria-label="Cambiar a español">ES</button></div>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-button><span></span><span></span><span class="sr-only" data-menu-label>Abrir menu</span></button>
+  </header>
+
+  <main id="conteudo" class="guia">
+    <div class="guia-conteudo">
+
+    <section class="hero" id="inicio" aria-labelledby="titulo">
+      <div>
+        <span class="rotulo">Material gratuito · PDF</span>
+        <h1 id="titulo">Guia de captação de recursos para organizações da <em>causa animal</em></h1>
+        <p class="lead">Um guia prático para ativistas e organizações animalistas que querem diversificar suas fontes de financiamento e ganhar sustentabilidade — das doações de indivíduos aos recursos públicos.</p>
+        <div class="acoes">
+          <button type="button" class="botao" id="abrir-form" aria-haspopup="dialog" aria-controls="janela-guia">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Baixar o guia
+          </button>
+        </div>
+        <p class="meta">PDF · 135 páginas · 9,7 MB · em português</p>
+      </div>
+      <figure class="capa">
+        <picture>
+          <source srcset="assets/guia-captacao/capa-guia-captacao.webp" type="image/webp">
+          <img src="assets/guia-captacao/capa-guia-captacao.jpg" alt="Capa do Guia de captação de recursos para organizações da causa animal" width="640" height="905">
+        </picture>
+      </figure>
+    </section>
+
+    <section class="secao" aria-labelledby="t-usar">
+      <div>
+        <h2 id="t-usar">Comece pelo pilar que faz sentido agora</h2>
+        <p>O guia não precisa ser lido do início ao fim. Escolha os caminhos mais adequados ao momento, à estrutura e ao território da sua organização.</p>
+        <ul class="dicas">
+          <li><b>Organizações em fase inicial</b> podem priorizar estratégias mais acessíveis e de implementação imediata.</li>
+          <li><b>Organizações mais estruturadas</b> podem explorar modalidades que exigem mais documentação e capacidade técnica.</li>
+          <li><b>Em cada pilar, você encontra</b> explicações, exemplos, requisitos, tempo médio de retorno e materiais de apoio.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="t-autores">
+      <div>
+        <h2 id="t-autores">Autores</h2>
+        <div class="autores">
+          <article>
+            <h3>Marcela Borges</h3><span class="parte-de">Parte 1</span>
+            <p>Atua com captação de recursos na Sociedade Vegetariana Brasileira desde 2019, com experiência em desenvolvimento estratégico, governança e gestão de equipes.</p>
+          </article>
+          <article>
+            <h3>Taylison Santos</h3><span class="parte-de">Parte 2</span>
+            <p>Atua no movimento de proteção animal com campanhas, voluntariado, monitoramento de compromissos corporativos e construção de parcerias.</p>
+          </article>
+          <article>
+            <h3>Sérgio Túlio Reis</h3><span class="parte-de">Parte 3</span>
+            <p>Médico-veterinário, perito criminal federal e doutor em patologia animal, com atuação no enfrentamento dos maus-tratos e na liderança de entidades de proteção animal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <p class="aviso">Este guia tem caráter exclusivamente informativo. Sempre que houver exigências legais, fiscais, contábeis ou administrativas, consulte as fontes oficiais e, quando necessário, profissionais especializados.</p>
+    </div>
+
+    <dialog class="janela" id="janela-guia" aria-labelledby="titulo-janela">
+      <div class="janela-corpo">
+        <button type="button" class="fechar" data-fechar aria-label="Fechar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+          <form class="form-guia" id="form-guia" novalidate>
+            <h2 class="form-titulo" id="titulo-janela">Baixe o guia gratuitamente</h2>
+            <p class="form-sub">Preencha seus dados e o download começa em seguida.</p>
+            <div class="campos">
+              <label class="campo">
+                <span>Nome <abbr title="obrigatório">*</abbr></span>
+                <input type="text" name="nome" autocomplete="name" required>
+              </label>
+              <label class="campo">
+                <span>E-mail <abbr title="obrigatório">*</abbr></span>
+                <input type="email" name="email" autocomplete="email" inputmode="email" required>
+              </label>
+              <label class="campo campo-largo">
+                <span>Organização <small>(opcional)</small></span>
+                <input type="text" name="organizacao" autocomplete="organization">
+              </label>
+            </div>
+            <label class="marcar">
+              <input type="checkbox" name="consentimento" value="sim" required>
+              <span>Autorizo a SELVA a guardar meus dados para registrar o download. <abbr title="obrigatório">*</abbr></span>
+            </label>
+            <label class="marcar">
+              <input type="checkbox" name="novidades" value="sim">
+              <span>Quero receber novidades da SELVA por e-mail.</span>
+            </label>
+            <!-- Campo invisível contra spam: pessoas não veem nem preenchem -->
+            <input type="text" name="site" class="isca" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="hidden" name="origem">
+            <p class="form-erro" role="alert" hidden></p>
+            <button type="submit" class="botao">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Baixar o guia
+            </button>
+          </form>
+
+          <div class="form-ok" id="form-ok" hidden tabindex="-1">
+            <h2 class="form-titulo">Obrigado!</h2>
+            <p>O download do guia vai começar em instantes.</p>
+            <p>Se não começar, <a id="link-pdf" href="assets/guia-captacao/guia-captacao-recursos-causa-animal.pdf" download>clique aqui para baixar o guia</a>.</p>
+            <button type="button" class="botao botao-fechar-ok" data-fechar>Fechar</button>
+          </div>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-main"><img src="assets/selva-institute-logo.svg" alt="Selva Institute"><p data-i18n="footerTagline">Formação de lideranças e organizações da sociedade civil.</p><div class="footer-region"><p data-i18n="regionPlain">Brasil · América Latina</p></div><dl class="footer-legal"><div><dt data-i18n="legalNameLabel">Razão social oficial</dt><dd data-i18n="legalName">INSTITUTO DE FORMAÇÃO DE LIDERANÇAS ESTRATÉGICAS PARA A AMERICA LATINA</dd></div><div><dt data-i18n="charityIdLabel">CNPJ / Charity ID</dt><dd data-i18n="charityId">69.587.971/0001-86</dd></div><div><dt data-i18n="physicalAddressLabel">Endereço físico</dt><dd><span data-i18n="addressLine1">Rua Dr Neto de Araujo, 320 — 13º andar — Conjunto 1304</span><br><span data-i18n="addressLine2">Vila Mariana — São Paulo — SP</span><br><span data-i18n="addressLine3">CEP 04.111-001 — Brasil</span></dd></div></dl></div>
+    <div class="shell footer-base"><p>© <span data-year></span> Selva Institute</p><div class="footer-base-links"><a href="transparencia.html" data-i18n="footerTransparency">Transparência institucional</a><a href="#conteudo" data-i18n="backToTop">Voltar ao topo ↑</a></div></div>
+  </footer>
+
+  <script>
+  (function () {
+    // Endereço que recebe as respostas do formulário: Apps Script ligado à planilha
+    // de downloads na conta geral@selvainstitute.org (aba "Downloads").
+    var ENDPOINT = "https://script.google.com/macros/s/AKfycbziReUQS1woz7yISK2muSYehv9BAA1FqquhHAoBLLuz2i5rifN_jxQc66dzY9nfdqvx/exec";
+    var PDF = "assets/guia-captacao/guia-captacao-recursos-causa-animal.pdf";
+
+    var janela = document.getElementById("janela-guia");
+    var abrir = document.getElementById("abrir-form");
+    var form = document.getElementById("form-guia");
+    var ok = document.getElementById("form-ok");
+    var erro = form.querySelector(".form-erro");
+    var botao = form.querySelector("button[type=submit]");
+
+    // Origem do acesso (ex.: ?origem=palestra no QR code ou ?utm_source=instagram)
+    var q = new URLSearchParams(location.search);
+    form.origem.value = q.get("origem") || q.get("utm_source") || "site";
+
+    function abrirJanela() {
+      if (janela.showModal) janela.showModal(); else janela.setAttribute("open", "");
+      document.body.classList.add("sem-rolagem");
+      setTimeout(function () { (ok.hidden ? form.nome : ok).focus(); }, 30);
+    }
+    function fecharJanela() { if (janela.close) janela.close(); else janela.removeAttribute("open"); }
+    janela.addEventListener("close", function () { document.body.classList.remove("sem-rolagem"); abrir.focus(); });
+    abrir.addEventListener("click", abrirJanela);
+    janela.addEventListener("click", function (e) {
+      if (e.target === janela || e.target.closest("[data-fechar]")) fecharJanela();
+    });
+
+    function mostrarErro(msg, campo) {
+      erro.textContent = msg; erro.hidden = false;
+      if (campo) { campo.setAttribute("aria-invalid", "true"); campo.focus(); }
+    }
+
+    function baixar() {
+      var a = document.createElement("a");
+      a.href = PDF; a.setAttribute("download", ""); document.body.appendChild(a);
+      a.click(); a.remove();
+    }
+
+    form.addEventListener("input", function (e) { e.target.removeAttribute("aria-invalid"); erro.hidden = true; });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var obrig = [["nome", "Preencha seu nome."], ["email", "Preencha um e-mail válido."]];
+      for (var i = 0; i < obrig.length; i++) {
+        var c = form[obrig[i][0]];
+        if (!c.value.trim() || !c.checkValidity()) return mostrarErro(obrig[i][1], c);
+      }
+      if (!form.consentimento.checked) return mostrarErro("Para baixar, marque a caixa de consentimento.", form.consentimento);
+      if (form.site.value) return; // spam
+
+      botao.disabled = true;
+      var dados = new FormData(form);
+      dados.delete("site");
+      dados.set("novidades", form.novidades.checked ? "sim" : "não");
+
+      var envio = ENDPOINT.indexOf("http") === 0
+        ? fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(dados), mode: "no-cors" }).catch(function () {})
+        : Promise.resolve();
+      // Não deixa a pessoa esperando: libera o download em até 3 segundos, mesmo se o envio das respostas demorar.
+      Promise.race([envio, new Promise(function (r) { setTimeout(r, 3000); })]).then(function () {
+        form.hidden = true; ok.hidden = false; ok.focus(); botao.disabled = false;
+        baixar();
+      });
+    });
+  })();
+  </script>
+  <script src="translations.js?v=20261204-1"></script><script src="script.js?v=20261204-1"></script>
+</body>
+</html>

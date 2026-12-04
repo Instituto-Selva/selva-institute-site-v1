@@ -69,8 +69,9 @@ function updateMetadata(dictionary) {
     transparency: ["transparencyDocumentTitle", "transparencyMetaDescription", "transparencyOgTitle", "transparencyOgDescription"],
     contact: ["contactDocumentTitle", "contactMetaDescription", "contactOgTitle", "contactOgDescription"],
   };
-  const [titleKey, descriptionKey, openGraphTitleKey, openGraphDescriptionKey] =
-    pageMetadataKeys[page] || pageMetadataKeys.home;
+  // Pages without translated metadata (e.g. guia-captacao, PT only) keep their own title and description.
+  if (!pageMetadataKeys[page]) return;
+  const [titleKey, descriptionKey, openGraphTitleKey, openGraphDescriptionKey] = pageMetadataKeys[page];
 
   document.title = dictionary[titleKey] || dictionary.documentTitle;
 
